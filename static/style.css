@@ -1,0 +1,88 @@
+:root {
+  --bg: #111827;
+  --surface: #1f2937;
+  --surface2: #374151;
+  --border: #374151;
+  --text: #f9fafb;
+  --muted: #9ca3af;
+  --accent: #f59e0b;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Noto Sans Thai', 'Segoe UI', sans-serif;
+  min-height: 100vh;
+}
+
+/* Navbar */
+.navbar {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+}
+
+/* KPI Cards */
+.kpi-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  transition: transform .15s, box-shadow .15s;
+}
+.kpi-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 24px rgba(0,0,0,.4);
+}
+.kpi-card .card-body {
+  padding: 1.25rem;
+}
+.kpi-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  margin-bottom: .75rem;
+}
+.kpi-label {
+  font-size: .75rem;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  margin-bottom: .25rem;
+}
+.kpi-value {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--text);
+  line-height: 1.2;
+}
+
+/* Chart cards */
+.chart-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+.chart-card .card-header {
+  background: transparent;
+  border-bottom: 1px solid var(--border);
+  font-weight: 600;
+  font-size: .875rem;
+  padding: .875rem 1.25rem;
+  color: var(--text);
+}
+.chart-card .card-body {
+  padding: 1.25rem;
+}
+
+/* Bootstrap color overrides for dark theme */
+.bg-warning-subtle { background: rgba(245,158,11,.15) !important; }
+.bg-info-subtle    { background: rgba(56,189,248,.15) !important; }
+.bg-success-subtle { background: rgba(52,211,153,.15) !important; }
+.bg-purple-subtle  { background: rgba(167,139,250,.15) !important; }
+.text-purple       { color: #a78bfa !important; }
+
+/* Spinner */
+.spinner-border { width: 3rem; height: 3rem; border-width: .3em; }
